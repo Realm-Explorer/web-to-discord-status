@@ -1,0 +1,13 @@
+project_id = "your-project-id"
+
+[api]
+port = 54321
+schemas = ["public", "graphql_public"]
+
+[auth]
+site_url = "http://localhost:3000"
+additional_redirect_urls = ["https://realmexplorer.xyz"]
+jwt_expiry = 3600
+
+[functions]
+# Individual function configuration can go here
